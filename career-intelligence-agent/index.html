@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Executive Career Intelligence & Job Search Assistant | Chandan</title>
+  <meta name="description" content="AI-driven, local executive branding, ATS optimization, matching engine, and career tracking dashboard for senior business development and market intelligence leaders.">
+  
+  <!-- FontAwesome Icons & Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar-nav">
+      <div class="logo-container">
+        <div class="logo-icon">C</div>
+        <span class="logo-text">Antigravity CI</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#" class="nav-link active" id="nav-dashboard" data-section="dashboard">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="nav-resume" data-section="resume">
+            <i class="fa-solid fa-file-invoice"></i>
+            <span>Resume Intelligence</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="nav-companies" data-section="companies">
+            <i class="fa-solid fa-building"></i>
+            <span>Target Companies</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="nav-match" data-section="match">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Match & Tailor</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="nav-tracker" data-section="tracker">
+            <i class="fa-solid fa-square-poll-horizontal"></i>
+            <span>Application Tracker</span>
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        <div class="candidate-mini-profile">
+          <div class="avatar">CS</div>
+          <div class="profile-info">
+            <span class="profile-name">Chandan</span>
+            <span class="profile-title">Consultant / Manager</span>
+          </div>
+        </div>
+      </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+      
+      <!-- Top Header -->
+      <header>
+        <div class="header-title">
+          <h1 id="view-title">Executive Dashboard</h1>
+          <p id="view-subtitle">Executive Career Intelligence and Application Pipeline</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" id="btn-export-data">
+            <i class="fa-solid fa-download"></i> Export Analytics
+          </button>
+          <button class="btn btn-primary" id="btn-quick-match">
+            <i class="fa-solid fa-bolt"></i> Match Job
+          </button>
+        </div>
+      </header>
+
+      <!-- View: Dashboard Overview -->
+      <section class="view-section active" id="sec-dashboard">
+        <!-- Stats Grid -->
+        <div class="grid-4" style="margin-bottom: 2rem;">
+          <div class="glass-card stat-card highlighted">
+            <div class="stat-val" id="stat-target-count">100</div>
+            <div class="stat-lbl">Target Companies</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-val" id="stat-applications-count">0</div>
+            <div class="stat-lbl">Applied Positions</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-val" id="stat-interviews-count">0</div>
+            <div class="stat-lbl">Interviews Scheduled</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-val" id="stat-avg-match">0%</div>
+            <div class="stat-lbl">Average Match Rate</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- GTM & Competencies Heatmap -->
+          <div class="glass-card">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-bullseye"></i> Executive Positioning</h2>
+            </div>
+            <div class="scoring-metrics">
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Business Development</span>
+                  <span>95%</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Market Intelligence</span>
+                  <span>90%</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Sales Enablement & Bidding</span>
+                  <span>88%</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 88%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>AI & Automation Solutions</span>
+                  <span>92%</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" style="width: 92%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Application Funnel -->
+          <div class="glass-card">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-filter"></i> Active Pipeline Funnel</h2>
+            </div>
+            <div class="scoring-metrics">
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Drafts Ready</span>
+                  <span id="funnel-draft">0</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" id="funnel-fill-draft" style="width: 0%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Awaiting Approval</span>
+                  <span id="funnel-awaiting">0</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" id="funnel-fill-awaiting" style="width: 0%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Applications Submitted</span>
+                  <span id="funnel-submitted">0</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" id="funnel-fill-submitted" style="width: 0%;"></div></div>
+              </div>
+              <div class="metric-bar-container">
+                <div class="metric-label-row">
+                  <span>Interviews Scheduled</span>
+                  <span id="funnel-interview">0</span>
+                </div>
+                <div class="bar-bg"><div class="bar-fill" id="funnel-fill-interview" style="width: 0%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Status & Quick Actions -->
+        <div class="glass-card" style="margin-top: 1.5rem;">
+          <div class="card-header">
+            <h2 class="card-title"><i class="fa-solid fa-terminal"></i> Agent Intelligence Console</h2>
+          </div>
+          <div style="background: rgba(0, 0, 0, 0.4); font-family: monospace; padding: 1.25rem; border-radius: 10px; line-height: 1.6; color: #10b981; border: 1px solid var(--glass-border);">
+            <div style="color: var(--text-muted);">[SYSTEM DETECTED STATE] - ONLINE</div>
+            <div>&gt; Parsed candidate Chandan (Chandra Shekar) successfully.</div>
+            <div>&gt; Top 100 Target Companies compiled and matched against GTM profile.</div>
+            <div>&gt; Awaiting job descriptions for real-time ATS optimization and tailoring.</div>
+            <div style="color: var(--accent); margin-top: 0.5rem;">&gt; Use the "Match & Tailor" tab to check alignment with a new job and generate custom materials.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View: Resume Intelligence -->
+      <section class="view-section" id="sec-resume">
+        <div class="grid-2">
+          <!-- Profile Card -->
+          <div class="glass-card highlighted">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-address-card"></i> Candidate Summary</h2>
+              <button class="btn btn-secondary btn-sm" id="btn-copy-raw-resume"><i class="fa-solid fa-copy"></i> Copy JSON</button>
+            </div>
+            
+            <div class="profile-block">
+              <h3>Contact Info</h3>
+              <p style="margin-bottom: 0.25rem;"><strong style="color: var(--text-muted);">Name:</strong> Chandra Shekar (Chandan)</p>
+              <p style="margin-bottom: 0.25rem;"><strong style="color: var(--text-muted);">Email:</strong> Chandra.shekar.nyx@gmail.com</p>
+              <p style="margin-bottom: 0.25rem;"><strong style="color: var(--text-muted);">Phone:</strong> (+91) 7026290379</p>
+              <p style="margin-bottom: 0.25rem;"><strong style="color: var(--text-muted);">LinkedIn:</strong> linkedin.com/in/chandanlamichhane</p>
+              <p><strong style="color: var(--text-muted);">Location:</strong> Bangalore, India (Global Relocation Ready)</p>
+            </div>
+
+            <div class="profile-block">
+              <h3>Professional Profile</h3>
+              <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-muted);" id="resume-summary-text"></p>
+            </div>
+
+            <div class="profile-block">
+              <h3>Key GTM Skills</h3>
+              <div class="tags-flex" id="resume-skills-tags"></div>
+            </div>
+
+            <div class="profile-block">
+              <h3>Certifications</h3>
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.85rem;" id="resume-certs-list"></ul>
+            </div>
+          </div>
+
+          <!-- Professional Experience Timeline -->
+          <div class="glass-card">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-history"></i> Employment History</h2>
+            </div>
+            <div class="exp-timeline" id="resume-experience-timeline"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View: Target Companies -->
+      <section class="view-section" id="sec-companies">
+        <div class="glass-card highlighted">
+          <div class="card-header">
+            <h2 class="card-title"><i class="fa-solid fa-building-circle-check"></i> Target Company Directory</h2>
+          </div>
+          
+          <div class="search-bar-container">
+            <input type="text" class="search-input" id="company-search-input" placeholder="Search by company name, sector, or India hub...">
+            <button class="btn btn-secondary" id="company-search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            <button class="btn btn-accent" id="btn-import-scanned"><i class="fa-solid fa-cloud-arrow-down"></i> Import Scanned Jobs</button>
+          </div>
+
+          <div class="table-container">
+            <table id="companies-table">
+              <thead>
+                <tr>
+                  <th>Company</th>
+                  <th>Headquarters</th>
+                  <th>Industry Sector</th>
+                  <th>India Hubs</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="companies-table-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="glass-card" id="card-scanned-jobs" style="display: none; margin-top: 1.5rem;">
+          <div class="card-header">
+            <h2 class="card-title"><i class="fa-solid fa-satellite-dish"></i> Scanned Job Openings (CLI Output)</h2>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Company</th>
+                  <th>Role</th>
+                  <th>Location</th>
+                  <th>Platform</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="scanned-jobs-table-body">
+                <!-- Scanned jobs populated here -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- View: Match & Tailor Engine -->
+      <section class="view-section" id="sec-match">
+        <div class="grid-2">
+          <!-- Job Description Input -->
+          <div class="glass-card highlighted">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-file-import"></i> Input Job Details</h2>
+            </div>
+            
+            <div class="form-group">
+              <label for="input-match-company">Target Company</label>
+              <input type="text" class="form-control" id="input-match-company" placeholder="e.g. Teleperformance">
+            </div>
+
+            <div class="form-group">
+              <label for="input-match-title">Job Title</label>
+              <input type="text" class="form-control" id="input-match-title" placeholder="e.g. Senior Manager - Sales Enablement">
+            </div>
+
+            <div class="form-group">
+              <label for="input-match-jd">Job Description Text</label>
+              <textarea class="jd-input-area" id="input-match-jd" placeholder="Paste the complete job description here (responsibilities, requirements, skills)..."></textarea>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <button class="btn btn-accent" id="btn-run-match-engine" style="flex: 1;">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Run Match Analysis
+              </button>
+              <button class="btn btn-secondary" id="btn-clear-match-engine">
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <!-- Matching Engine Scores -->
+          <div class="glass-card" id="match-results-card">
+            <div class="card-header">
+              <h2 class="card-title"><i class="fa-solid fa-square-poll-vertical"></i> Match Diagnostics</h2>
+            </div>
+            
+            <div class="grid-2" style="margin-bottom: 2rem; align-items: center;">
+              <div class="circle-score-container">
+                <div class="circle-score" id="match-radial-circle">
+                  <div class="circle-val" id="match-overall-val">0%</div>
+                </div>
+                <div class="stat-lbl" style="font-weight: 700;">Overall Match</div>
+              </div>
+              
+              <div class="scoring-metrics">
+                <div class="metric-bar-container">
+                  <div class="metric-label-row">
+                    <span>Skill Alignment</span>
+                    <span id="match-score-skills">0%</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" id="bar-match-skills"></div></div>
+                </div>
+                <div class="metric-bar-container">
+                  <div class="metric-label-row">
+                    <span>Domain / Industry Match</span>
+                    <span id="match-score-industry">0%</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" id="bar-match-industry"></div></div>
+                </div>
+                <div class="metric-bar-container">
+                  <div class="metric-label-row">
+                    <span>Keyword Coverage</span>
+                    <span id="match-score-keywords">0%</span>
+                  </div>
+                  <div class="bar-bg"><div class="bar-fill" id="bar-match-keywords"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-block">
+              <h3>Missing Skills & Keywords</h3>
+              <div class="tags-flex" id="match-missing-tags">
+                <span class="text-dark" style="font-size: 0.85rem; font-style: italic;">No analysis run yet</span>
+              </div>
+            </div>
+
+            <div class="profile-block">
+              <h3>Interview Key Strengths</h3>
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted);" id="match-strengths-list">
+                <li><i class="fa-solid fa-check" style="color: var(--success); margin-right: 0.5rem;"></i> Direct experience in BPO/ITES GTM execution</li>
+              </ul>
+            </div>
+
+            <div class="profile-block">
+              <h3>Interview Risks & Gaps</h3>
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted);" id="match-risks-list">
+                <li><i class="fa-solid fa-triangle-exclamation" style="color: var(--warning); margin-right: 0.5rem;"></i> Run analysis to identify potential interview hurdles</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Generated Documents Output Card -->
+        <div class="glass-card" id="card-generator-output" style="margin-top: 1.5rem; display: none;">
+          <div class="card-header">
+            <h2 class="card-title"><i class="fa-solid fa-envelope-open-text"></i> Tailored Executive Outreach Assets</h2>
+            <button class="btn btn-primary btn-sm" id="btn-save-matched-app"><i class="fa-solid fa-floppy-disk"></i> Save to Application Tracker</button>
+          </div>
+
+          <div class="tabs-nav" id="gen-tabs-nav">
+            <button class="tab-btn active" data-tab="tab-cover-letter">Cover Letter</button>
+            <button class="tab-btn" data-tab="tab-recruiter-email">Recruiter Email</button>
+            <button class="tab-btn" data-tab="tab-linkedin-message">LinkedIn Outreach</button>
+            <button class="tab-btn" data-tab="tab-hiring-manager">Hiring Manager Intro</button>
+            <button class="tab-btn" data-tab="tab-ats-resume">Resume Enhancements</button>
+          </div>
+
+          <!-- Cover Letter Tab -->
+          <div class="tab-content active" id="tab-cover-letter">
+            <div class="generated-text-container">
+              <button class="copy-btn" onclick="copyGeneratedText('text-cover-letter')"><i class="fa-solid fa-copy"></i> Copy</button>
+              <div id="text-cover-letter">Running analysis...</div>
+            </div>
+          </div>
+
+          <!-- Recruiter Email Tab -->
+          <div class="tab-content" id="tab-recruiter-email">
+            <div class="generated-text-container">
+              <button class="copy-btn" onclick="copyGeneratedText('text-recruiter-email')"><i class="fa-solid fa-copy"></i> Copy</button>
+              <div id="text-recruiter-email">Running analysis...</div>
+            </div>
+          </div>
+
+          <!-- LinkedIn Message Tab -->
+          <div class="tab-content" id="tab-linkedin-message">
+            <div class="generated-text-container">
+              <button class="copy-btn" onclick="copyGeneratedText('text-linkedin-message')"><i class="fa-solid fa-copy"></i> Copy</button>
+              <div id="text-linkedin-message">Running analysis...</div>
+            </div>
+          </div>
+
+          <!-- Hiring Manager Intro Tab -->
+          <div class="tab-content" id="tab-hiring-manager">
+            <div class="generated-text-container">
+              <button class="copy-btn" onclick="copyGeneratedText('text-hiring-manager')"><i class="fa-solid fa-copy"></i> Copy</button>
+              <div id="text-hiring-manager">Running analysis...</div>
+            </div>
+          </div>
+
+          <!-- ATS Resume Enhancements Tab -->
+          <div class="tab-content" id="tab-ats-resume">
+            <div class="generated-text-container">
+              <button class="copy-btn" onclick="copyGeneratedText('text-ats-resume')"><i class="fa-solid fa-copy"></i> Copy</button>
+              <div id="text-ats-resume">Running analysis...</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View: Application Tracker -->
+      <section class="view-section" id="sec-tracker">
+        <div class="card-header" style="margin-bottom: 1.5rem;">
+          <h2 class="card-title" style="font-size: 1.5rem;"><i class="fa-solid fa-square-poll-horizontal"></i> Active Application Tracking</h2>
+          <button class="btn btn-primary" id="btn-add-tracker-modal"><i class="fa-solid fa-plus"></i> New Application</button>
+        </div>
+
+        <div class="kanban-board">
+          <!-- Column: Draft Ready -->
+          <div class="kanban-col" data-status="Draft Ready">
+            <div class="col-header">
+              <span class="col-title"><i class="fa-solid fa-file-pen" style="color: var(--text-muted);"></i> Draft Ready</span>
+              <span class="col-count" id="count-draft">0</span>
+            </div>
+            <div class="kanban-cards-container" id="container-draft" ondragover="allowDrop(event)" ondrop="drop(event, 'Draft Ready')">
+              <!-- Cards here -->
+            </div>
+          </div>
+
+          <!-- Column: Awaiting Approval -->
+          <div class="kanban-col" data-status="Awaiting Approval">
+            <div class="col-header">
+              <span class="col-title"><i class="fa-solid fa-user-check" style="color: var(--warning);"></i> Awaiting Approval</span>
+              <span class="col-count" id="count-awaiting">0</span>
+            </div>
+            <div class="kanban-cards-container" id="container-awaiting" ondragover="allowDrop(event)" ondrop="drop(event, 'Awaiting Approval')">
+              <!-- Cards here -->
+            </div>
+          </div>
+
+          <!-- Column: Submitted -->
+          <div class="kanban-col" data-status="Submitted">
+            <div class="col-header">
+              <span class="col-title"><i class="fa-solid fa-paper-plane" style="color: var(--info);"></i> Submitted</span>
+              <span class="col-count" id="count-submitted">0</span>
+            </div>
+            <div class="kanban-cards-container" id="container-submitted" ondragover="allowDrop(event)" ondrop="drop(event, 'Submitted')">
+              <!-- Cards here -->
+            </div>
+          </div>
+
+          <!-- Column: Interview Scheduled -->
+          <div class="kanban-col" data-status="Interview Scheduled">
+            <div class="col-header">
+              <span class="col-title"><i class="fa-solid fa-calendar-check" style="color: var(--success);"></i> Interview Scheduled</span>
+              <span class="col-count" id="count-interview">0</span>
+            </div>
+            <div class="kanban-cards-container" id="container-interview" ondragover="allowDrop(event)" ondrop="drop(event, 'Interview Scheduled')">
+              <!-- Cards here -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Modal: Add New Application -->
+  <div class="modal" id="modal-add-application">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Add Application</h3>
+        <button class="modal-close" id="btn-close-modal">&times;</button>
+      </div>
+      
+      <div class="form-group">
+        <label for="form-company">Company Name</label>
+        <input type="text" class="form-control" id="form-company" required placeholder="e.g. Teleperformance">
+      </div>
+
+      <div class="form-group">
+        <label for="form-role">Job Title</label>
+        <input type="text" class="form-control" id="form-role" required placeholder="e.g. Senior Manager - Business Development">
+      </div>
+
+      <div class="form-group">
+        <label for="form-score">Match Score % (Optional)</label>
+        <input type="number" class="form-control" id="form-score" min="0" max="100" value="85">
+      </div>
+
+      <div class="form-group">
+        <label for="form-status">Initial Status</label>
+        <select class="form-control" id="form-status">
+          <option value="Draft Ready">Draft Ready</option>
+          <option value="Awaiting Approval">Awaiting Approval</option>
+          <option value="Submitted">Submitted</option>
+          <option value="Interview Scheduled">Interview Scheduled</option>
+        </select>
+      </div>
+
+      <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+        <button class="btn btn-primary" id="btn-save-application" style="flex: 1;">Save Application</button>
+        <button class="btn btn-secondary" id="btn-cancel-application">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

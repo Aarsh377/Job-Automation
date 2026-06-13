@@ -1,0 +1,111 @@
+{
+  "personal_info": {
+    "name": "Chandra Shekar (Chandan)",
+    "location": "Bangalore, India",
+    "relocation": "Global Relocation Ready",
+    "phone": "+91 7026290379",
+    "email": "Chandra.shekar.nyx@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/chandanlamichhane"
+  },
+  "summary": "Strategic Business Development & Market Intelligence Manager with a proven track record of driving growth, pipeline velocity, and leading GTM strategy across ITES, BPO, BPM, and Digital Transformation industries. Expertise in AI-powered ABM, omnichannel demand generation campaigns, bid strategies (Smart Bidder, NCNB/ECNB workflows), and sales enablement to secure high-value ACV deals ($50M+) in global markets (UK, Europe, US, APAC, EMEA).",
+  "competencies": [
+    "Demand Generation, Channel Sales, GTM Strategy & ABM Execution",
+    "AI-Driven Sales, Business Development & Market Intelligence",
+    "Full-cycle lead generation, pipeline velocity enhancement, and strategic deal closures"
+  ],
+  "skills": {
+    "platforms": ["6sense", "HubSpot", "Salesloft", "LinkedIn Sales Navigator"],
+    "automation_ai": ["N8N", "Make.com", "Bolt", "Copilot", "ChatGPT-4/5"],
+    "marketing_campaigns": ["Pardot", "LinkedIn Paid Social", "Instagram Ads", "Mailchimp", "MS365 Outlook Mailer"],
+    "analytics_pm": ["Tableau", "Power BI", "JIRA"],
+    "crm_compliance": ["Salesforce implementation", "GDPR compliance"],
+    "presales_bid": ["Bid strategy", "Bid library management", "Proposal development", "Global pre-sales", "Smart Bidder", "NCNB/ECNB workflows"]
+  },
+  "experience": [
+    {
+      "period": "DECEMBER 2025 – Current",
+      "company": "Ingram Micro (Adobe Business)",
+      "role": "Consultant (L4) – Business Development",
+      "location": "Bengaluru, India",
+      "details": [
+        "Drove new business and partner retention through quarterly plans and GTM execution.",
+        "Led GTM strategy for Adobe solutions (Creative Cloud, Document Cloud, Sign, Experience Cloud) across the region, delivering measurable growth in partner revenue and customer acquisition.",
+        "Analyzed and optimized partner performance metrics, presenting compelling value propositions to CXOs and leadership teams to strengthen strategic alignment and accelerate sales outcomes.",
+        "Forecasted revenue, tracked KPIs, and adapted plans in real time, ensuring agility in execution and exceeding sales goals year-over-year.",
+        "Collaborated cross-functionally with TAMs, billing, sales, marketing, and product teams to design enablement programs, lead training initiatives, and drive sales acceleration across partner ecosystems."
+      ]
+    },
+    {
+      "period": "JULY 2023 – AUGUST 2025",
+      "company": "Capita",
+      "role": "Market Intelligence Manager",
+      "location": "Bengaluru, India (Remote)",
+      "details": [
+        "Surpassed 100% of sales targets through AI-driven Account-Based Marketing (ABM), fueling high-quality lead generation across priority segments.",
+        "Orchestrated omnichannel campaigns using Pardot and LinkedIn Paid Social, optimizing outreach, conversion rates, and performance tracking.",
+        "Led market intelligence initiatives, delivering deep-dive research, persona profiling, battlecards, and vendor benchmarking to sharpen GTM strategy.",
+        "Refined bid strategy for NCNB and ECNB by embedding competitive intelligence into Smart Bidder–driven proposal workflows, boosting win rates and continuously enhancing the bid library.",
+        "Built sales enablement engines that aligned marketing and sales teams, enabling a structured 30-60-90- day sales pipeline."
+      ]
+    },
+    {
+      "period": "APRIL 2023 – JULY 2023",
+      "company": "TaskUs",
+      "role": "Senior Demand Generation Manager (BD)",
+      "location": "Bengaluru, India (Remote)",
+      "details": [
+        "Leveraged advanced sales orchestration tools (6Sense, Salesloft, LinkedIn Sales Navigator) to drive precision account targeting and engagement across priority buying committees.",
+        "Executed compliant, insight-led email campaigns, aligning behavioral data with sales plays to accelerate demand generation and pipeline velocity.",
+        "Activated market intelligence frameworks to qualify 3–4 high-value opportunities and schedule 37+ stakeholder meetings in a quarter, fueling early-stage bid planning and pursuit strategies.",
+        "Facilitated bid team readiness by surfacing competitive signals and buyer intent, supporting NCNB/ECNB proposal alignment and strategic positioning."
+      ]
+    },
+    {
+      "period": "SEPTEMBER 2021 – NOVEMBER 2022",
+      "company": "Support.com (ITES)",
+      "role": "Senior Manager, Business Development",
+      "location": "Bengaluru, India (Remote)",
+      "details": [
+        "Drove demand generation and pipeline acceleration across BPO, Smart Home, Enterprise Subscription, IOT and Tech Support service lines by qualifying leads and nurturing high-value opportunities.",
+        "Applied market intelligence to target SMB segments in home warranty and cybersecurity, refining outreach strategies and enhancing buyer engagement.",
+        "Aligned GTM execution with competitive insights and stakeholder mapping, contributing to proposal success and strategic positioning.",
+        "Consistently exceeded KRAs through data-backed performance delivery across annual, half-yearly, and quarterly cycles, supporting sales enablement and pursuit planning."
+      ]
+    },
+    {
+      "period": "AUGUST 2004 – SEPTEMBER 2021",
+      "company": "Startek (Aegis Global)",
+      "role": "Senior Manager, Lead Generation (BD)",
+      "location": "Bengaluru, India",
+      "details": [
+        "Spearheaded lead generation efforts and operated as a high-performing individual contributor across US, UK, APAC and EMEA markets, driving new business acquisition and strategic account penetration.",
+        "Built GTM-aligned sales pipelines for Aegis Lisa, analytics, shared services, procurement and spend management, and digital CX offerings, targeting high-growth verticals and accelerating deal velocity.",
+        "Ensured sales success through coordinated pre-sales support, bid strategy formulation, and stakeholder engagement across multi-tiered buying groups.",
+        "Secured multiple high-value deals, including contracts exceeding $50M+ ACV, during tenure at Startek— contributing directly to revenue growth and enterprise expansion."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA - International Business (DE)",
+      "institution": "Annamalai University",
+      "location": "Bangalore, KA",
+      "period": "2016-2018"
+    },
+    {
+      "degree": "BBA - Elements of Insurance (DE)",
+      "institution": "Annamalai University",
+      "location": "Bangalore, KA",
+      "period": "2011-2014"
+    }
+  ],
+  "certifications": [
+    "Digital Marketing Advanced – Learntube.ai | Issued: 06/2024",
+    "Generative AI Fundamentals – Databricks | Issued: 08/2024",
+    "Generative AI Skill Fest Challenge – Microsoft | Issued: 03/2025",
+    "Adobe Certification – Adobe CB Connections | Issued 01/2026",
+    "AWS Service Fundamentals for Beginners – Simplilearn | Issued: 08/2025",
+    "Azure Fundamentals – Simplilearn | Issued: 08/2025",
+    "Facebook and Instagram Ads – Skill Nation | Issued 07/2025."
+  ]
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "name": "Capita",
+    "hq": "London, United Kingdom",
+    "sector": "Business Services & BPO",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Direct career alignment as a former Market Intelligence Manager here. Opportunities in Senior Manager - Business Development and GTM roles.",
+    "career_url": "https://www.capita.com/careers"
+  },
+  {
+    "id": 2,
+    "name": "Serco",
+    "hq": "Hook, United Kingdom",
+    "sector": "Public Services & BPO",
+    "india_hubs": ["Bengaluru", "Gurugram"],
+    "relevance": "Global BPO operator hiring Senior Managers for Business Development, pre-sales support, and bidding pipelines.",
+    "career_url": "https://www.serco.com/careers"
+  },
+  {
+    "id": 3,
+    "name": "WNS Global Services",
+    "hq": "London, United Kingdom",
+    "sector": "BPM & BPO",
+    "india_hubs": ["Bengaluru", "Pune", "Mumbai", "Gurugram", "Chennai"],
+    "relevance": "Major player in BPM and business transformation; fits experience in demand gen, analytics, and high-value ACV bidding.",
+    "career_url": "https://www.wns.com/careers"
+  },
+  {
+    "id": 4,
+    "name": "Teleperformance",
+    "hq": "Paris, France",
+    "sector": "Customer Experience & BPO",
+    "india_hubs": ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Gurugram"],
+    "relevance": "Largest global CX provider. High demand for BD, Sales Enablement, and Market Intelligence managers to lead enterprise pursuits.",
+    "career_url": "https://www.teleperformance.com/en-us/careers"
+  },
+  {
+    "id": 5,
+    "name": "Webhelp",
+    "hq": "Paris, France",
+    "sector": "Customer Experience & BPO",
+    "india_hubs": ["Bengaluru", "Gurugram", "Mumbai"],
+    "relevance": "European BPO giant (merged with Concentrix) with growing Indian presence. Needs lead generation and GTM expertise.",
+    "career_url": "https://webhelp.com/careers/"
+  },
+  {
+    "id": 6,
+    "name": "Capgemini",
+    "hq": "Paris, France",
+    "sector": "IT Consulting & Tech Services",
+    "india_hubs": ["Bengaluru", "Pune", "Hyderabad", "Chennai", "Noida", "Mumbai"],
+    "relevance": "Leading technology consulting firm. Roles in Sales Enablement, Market Intelligence, and GTM Strategy for enterprise services.",
+    "career_url": "https://www.capgemini.com/careers/"
+  },
+  {
+    "id": 7,
+    "name": "Atos / Eviden",
+    "hq": "Bezons, France",
+    "sector": "IT Consulting & Digital Services",
+    "india_hubs": ["Bengaluru", "Pune", "Chennai", "Mumbai"],
+    "relevance": "Focuses on cloud, security, and digital transformation. Value propositions match pre-sales and GTM capabilities.",
+    "career_url": "https://atos.net/en/careers"
+  },
+  {
+    "id": 8,
+    "name": "Sopra Steria",
+    "hq": "Paris, France",
+    "sector": "Digital Transformation & IT Services",
+    "india_hubs": ["Bengaluru", "Noida", "Chennai"],
+    "relevance": "European consulting powerhouse with a strong Indian footprint. Focuses on public and private enterprise deals.",
+    "career_url": "https://www.soprasteria.com/careers"
+  },
+  {
+    "id": 9,
+    "name": "Computacenter",
+    "hq": "Hatfield, United Kingdom",
+    "sector": "IT Infrastructure & Services",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Large UK-based IT provider. Active hiring for offshore business support, pre-sales enablement, and channel partnerships.",
+    "career_url": "https://www.computacenter.com/careers"
+  },
+  {
+    "id": 10,
+    "name": "Orange Business Services",
+    "hq": "Paris, France",
+    "sector": "Cloud & Telecom IT Services",
+    "india_hubs": ["Bengaluru", "Gurugram", "Mumbai"],
+    "relevance": "Digital services integrator. Matches background in IoT, cloud offerings, and enterprise subscription sales.",
+    "career_url": "https://www.orange-business.com/en/careers"
+  },
+  {
+    "id": 11,
+    "name": "BT Group",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Telecom & Technology",
+    "india_hubs": ["Bengaluru", "Gurugram"],
+    "relevance": "Captive GCC looking for operational excellence, GTM support, and competitive intelligence to support global units.",
+    "career_url": "https://www.bt.com/careers"
+  },
+  {
+    "id": 12,
+    "name": "Vodafone Group",
+    "hq": "Newbury, United Kingdom",
+    "sector": "GCC - Telecom & Technology",
+    "india_hubs": ["Bengaluru", "Pune", "Ahmedabad"],
+    "relevance": "Vodafone Shared Services (VSS) hires extensively for business analysis, pipeline ops, and market research teams.",
+    "career_url": "https://www.vodafone.com/careers"
+  },
+  {
+    "id": 13,
+    "name": "Barclays",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Pune", "Chennai", "Mumbai"],
+    "relevance": "Huge technology and operations GCC. Opportunities in strategic planning, vendor governance, and business management.",
+    "career_url": "https://search.jobs.barclays/"
+  },
+  {
+    "id": 14,
+    "name": "HSBC",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Hyderabad", "Pune", "Chennai"],
+    "relevance": "HSBC Technology & Services centers hire for business management, market research, and sales enablement functions.",
+    "career_url": "https://www.hsbc.com/careers"
+  },
+  {
+    "id": 15,
+    "name": "Standard Chartered",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Standard Chartered GBS (Global Business Services) provides extensive scope for business strategy, metrics analysis, and GTM support.",
+    "career_url": "https://www.sc.com/en/careers/"
+  },
+  {
+    "id": 16,
+    "name": "Lloyds Banking Group",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Hyderabad"],
+    "relevance": "Newly expanding GCC focused on digital engineering and business services. High demand for strategic operations managers.",
+    "career_url": "https://www.lloydsbankinggroupjobs.com/"
+  },
+  {
+    "id": 17,
+    "name": "NatWest Group",
+    "hq": "Edinburgh, United Kingdom",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Gurugram", "Chennai"],
+    "relevance": "Strong GCC operations focus. Matches skills in pipeline velocity, JIRA, Power BI, and stakeholder management.",
+    "career_url": "https://jobs.natwestgroup.com/"
+  },
+  {
+    "id": 18,
+    "name": "Tesco",
+    "hq": "Welwyn Garden City, United Kingdom",
+    "sector": "GCC - Retail Technology",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Tesco Bengaluru (Tesco Business Services) handles retail ops, demand planning, and business analytics globally.",
+    "career_url": "https://www.tescobangalore.com/"
+  },
+  {
+    "id": 19,
+    "name": "AstraZeneca",
+    "hq": "Cambridge, United Kingdom",
+    "sector": "GCC - Healthcare & Life Sciences",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "AstraZeneca Global Technology Center (GTC) operates major business analytics and enterprise IT operations in Bengaluru.",
+    "career_url": "https://careers.astrazeneca.com/"
+  },
+  {
+    "id": 20,
+    "name": "GSK",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Healthcare",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "GSK Global Business Services (GBS) hires for business enablement, commercial operations, and market intelligence support.",
+    "career_url": "https://us.gsk.com/en-us/careers/"
+  },
+  {
+    "id": 21,
+    "name": "BP",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Energy",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "BP's Global Business Services center in Pune and digital hub in Bengaluru hire managers to drive digital CX and vendor alignment.",
+    "career_url": "https://www.bp.com/en/global/corporate/careers.html"
+  },
+  {
+    "id": 22,
+    "name": "Shell",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Energy",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Shell Business Operations (SBO) Bengaluru is one of the largest GCC hubs in India, driving B2B sales analytics and market intelligence.",
+    "career_url": "https://www.shell.com/careers.html"
+  },
+  {
+    "id": 23,
+    "name": "Unilever",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - FMCG",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Unilever's IT and shared services hubs in Bengaluru run global campaigns, market insights, and CRM/Salesforce analytics.",
+    "career_url": "https://careers.unilever.com/"
+  },
+  {
+    "id": 24,
+    "name": "ABB",
+    "hq": "Zurich, Switzerland",
+    "sector": "GCC - Industrial & Automation",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Hires for global pre-sales, commercial operations excellence, and digital transformation strategy.",
+    "career_url": "https://new.abb.com/jobs"
+  },
+  {
+    "id": 25,
+    "name": "Schneider Electric",
+    "hq": "Rueil-Malmaison, France",
+    "sector": "GCC - Energy Management",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Extensive business development, partner ecosystem management, and sales operations roles in India.",
+    "career_url": "https://www.se.com/ww/en/about-us/careers/overview.jsp"
+  },
+  {
+    "id": 26,
+    "name": "Siemens",
+    "hq": "Munich, Germany",
+    "sector": "GCC - Industrial & Technology",
+    "india_hubs": ["Bengaluru", "Pune", "Noida"],
+    "relevance": "Siemens Technology and Services (STS) center hires for GTM, analytics, and business transformation initiatives.",
+    "career_url": "https://www.siemens.com/global/en/company/jobs.html"
+  },
+  {
+    "id": 27,
+    "name": "Bosch",
+    "hq": "Gerlingen, Germany",
+    "sector": "GCC - Technology & Engineering",
+    "india_hubs": ["Bengaluru", "Coimbatore"],
+    "relevance": "Bosch Global Software Technologies (BGSW) is a massive GCC with opportunities in strategic marketing, sales support, and IoT.",
+    "career_url": "https://www.bosch.in/careers/"
+  },
+  {
+    "id": 28,
+    "name": "SAP",
+    "hq": "Walldorf, Germany",
+    "sector": "Enterprise Software",
+    "india_hubs": ["Bengaluru", "Pune", "Mumbai"],
+    "relevance": "SAP Labs Bangalore is a premier hub. Roles in product management, sales enablement, and enterprise sales support.",
+    "career_url": "https://www.sap.com/about/careers.html"
+  },
+  {
+    "id": 29,
+    "name": "Philips",
+    "hq": "Amsterdam, Netherlands",
+    "sector": "GCC - HealthTech",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Philips Innovation Campus (PIC) Bengaluru leverages analytics, GTM strategy, and CRM systems for global product lines.",
+    "career_url": "https://www.careers.philips.com/global/en"
+  },
+  {
+    "id": 30,
+    "name": "Maersk",
+    "hq": "Copenhagen, Denmark",
+    "sector": "GCC - Logistics & Shipping",
+    "india_hubs": ["Bengaluru", "Pune", "Chennai"],
+    "relevance": "Maersk GSC (Global Service Centres) hires for digital transformation, business development support, and commercial ops.",
+    "career_url": "https://www.maersk.com/careers"
+  },
+  {
+    "id": 31,
+    "name": "Allianz",
+    "hq": "Munich, Germany",
+    "sector": "GCC - Insurance",
+    "india_hubs": ["Trivandrum", "Pune"],
+    "relevance": "Allianz Services provides global insurance operations support; needs bid management, compliance, and GTM alignment.",
+    "career_url": "https://careers.allianz.com/"
+  },
+  {
+    "id": 32,
+    "name": "Swiss Re",
+    "hq": "Zurich, Switzerland",
+    "sector": "GCC - Reinsurance",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Swiss Re Global Business Solutions (GBS) Bengaluru has a large workforce focused on analytics, risk intelligence, and sales ops.",
+    "career_url": "https://www.swissre.com/careers.html"
+  },
+  {
+    "id": 33,
+    "name": "Zurich Insurance",
+    "hq": "Zurich, Switzerland",
+    "sector": "GCC - Insurance",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Hires for data analytics, market intelligence, and global program management roles in their Bangalore operations center.",
+    "career_url": "https://www.zurich.com/careers"
+  },
+  {
+    "id": 34,
+    "name": "AXA",
+    "hq": "Paris, France",
+    "sector": "GCC - Insurance",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "AXA GBS offers careers in business intelligence, project management, and sales support functions.",
+    "career_url": "https://www.axa.com/en/careers"
+  },
+  {
+    "id": 35,
+    "name": "UBS",
+    "hq": "Zurich, Switzerland",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Pune", "Mumbai"],
+    "relevance": "UBS Business Solutions centers hire for project management, strategic change, and sales support teams.",
+    "career_url": "https://www.ubs.com/global/en/careers.html"
+  },
+  {
+    "id": 36,
+    "name": "Deutsche Bank",
+    "hq": "Frankfurt, Germany",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Pune", "Jaipur", "Mumbai"],
+    "relevance": "DWS and Deutsche Bank GCC centers hire managers for operations strategy, dashboard analytics, and CRM platforms.",
+    "career_url": "https://careers.db.com/"
+  },
+  {
+    "id": 37,
+    "name": "Societe Generale",
+    "hq": "Paris, France",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Societe Generale Global Solution Centre (SG GSC) in Bangalore hires managers for business analytics and strategic sales enablement.",
+    "career_url": "https://careers.societegenerale.com/"
+  },
+  {
+    "id": 38,
+    "name": "BNP Paribas",
+    "hq": "Paris, France",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru", "Mumbai", "Chennai"],
+    "relevance": "BNP Paribas India Solutions operates large back-office and technology hubs hiring for strategic coordination and compliance.",
+    "career_url": "https://www.bnpparibas.co.in/en/careers/"
+  },
+  {
+    "id": 39,
+    "name": "Santander",
+    "hq": "Madrid, Spain",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Santander Global Technology & Operations is scaling its Bangalore center, looking for strategic process and analytics managers.",
+    "career_url": "https://www.becas-santander.com/en"
+  },
+  {
+    "id": 40,
+    "name": "H&M",
+    "hq": "Stockholm, Sweden",
+    "sector": "GCC - Retail",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "H&M Group Business Services in Bangalore supports global supply chain, customer service, and digital commerce analytics.",
+    "career_url": "https://career.hm.com/"
+  },
+  {
+    "id": 41,
+    "name": "Marks & Spencer",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Retail",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "M&S India offices coordinate commercial execution, sourcing analytics, and GTM operations.",
+    "career_url": "https://jobs.marksandspencer.com/"
+  },
+  {
+    "id": 42,
+    "name": "Booking.com",
+    "hq": "Amsterdam, Netherlands",
+    "sector": "GCC - Tech & Travel",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Growing Bangalore GCC focusing on partner services, commercial analytics, and digital CX optimization.",
+    "career_url": "https://careers.booking.com/"
+  },
+  {
+    "id": 43,
+    "name": "Ericsson",
+    "hq": "Stockholm, Sweden",
+    "sector": "GCC - Telecom",
+    "india_hubs": ["Bengaluru", "Noida", "Gurugram"],
+    "relevance": "Ericsson Global Services centers hire extensively for pre-sales support, bid management, and analytics.",
+    "career_url": "https://www.ericsson.com/en/careers"
+  },
+  {
+    "id": 44,
+    "name": "Nokia",
+    "hq": "Espoo, Finland",
+    "sector": "GCC - Telecom",
+    "india_hubs": ["Bengaluru", "Noida"],
+    "relevance": "Nokia's Bangalore R&D and services hub recruits for business operations management and GTM strategy support.",
+    "career_url": "https://www.nokia.com/about-us/careers/"
+  },
+  {
+    "id": 45,
+    "name": "ASML",
+    "hq": "Veldhoven, Netherlands",
+    "sector": "GCC - Semiconductor Tech",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Expanding support and IT center in Bangalore. Needs operational managers to align supply and demand analytics.",
+    "career_url": "https://www.asml.com/en/careers"
+  },
+  {
+    "id": 46,
+    "name": "Henkel",
+    "hq": "Düsseldorf, Germany",
+    "sector": "GCC - Consumer Goods & Chemicals",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Henkel Global Business Services (GBS) hires for sales operations support, Salesforce, and digital campaign analytics.",
+    "career_url": "https://www.henkel.in/careers"
+  },
+  {
+    "id": 47,
+    "name": "BASF",
+    "hq": "Ludwigshafen, Germany",
+    "sector": "GCC - Chemicals",
+    "india_hubs": ["Bengaluru", "Navi Mumbai"],
+    "relevance": "BASF Shared Services centers hire for business services management, market research, and partner support.",
+    "career_url": "https://www.basf.com/in/en/careers.html"
+  },
+  {
+    "id": 48,
+    "name": "DHL",
+    "hq": "Bonn, Germany",
+    "sector": "GCC - Logistics",
+    "india_hubs": ["Bengaluru", "Chennai", "Pune"],
+    "relevance": "DHL Information Services and shared services hubs manage global logistics support and B2B sales analytics.",
+    "career_url": "https://careers.dhl.com/global/en"
+  },
+  {
+    "id": 49,
+    "name": "Kuehne+Nagel",
+    "hq": "Schindellegi, Switzerland",
+    "sector": "GCC - Logistics",
+    "india_hubs": ["Bengaluru", "Delhi"],
+    "relevance": "Global shared service center handles operations, CRM data tracking, and sales operations support.",
+    "career_url": "https://jobs.kuehne-nagel.com/"
+  },
+  {
+    "id": 50,
+    "name": "Sanofi",
+    "hq": "Paris, France",
+    "sector": "GCC - Healthcare",
+    "india_hubs": ["Hyderabad", "Mumbai"],
+    "relevance": "Sanofi's global services center in India handles commercial analytics, GTM support, and CRM analytics.",
+    "career_url": "https://www.sanofi.com/en/careers"
+  },
+  {
+    "id": 51,
+    "name": "Novartis",
+    "hq": "Basel, Switzerland",
+    "sector": "GCC - Healthcare",
+    "india_hubs": ["Hyderabad", "Bengaluru"],
+    "relevance": "Novartis Business Services (NBS) is a major GCC operation hiring for market intelligence, business ops, and GTM.",
+    "career_url": "https://www.novartis.com/careers"
+  },
+  {
+    "id": 52,
+    "name": "Roche",
+    "hq": "Basel, Switzerland",
+    "sector": "GCC - Healthcare",
+    "india_hubs": ["Pune", "Bengaluru"],
+    "relevance": "Roche Information Solutions centers hire for technology enablement, business consulting, and analytical systems.",
+    "career_url": "https://www.roche.com/careers"
+  },
+  {
+    "id": 53,
+    "name": "Boehringer Ingelheim",
+    "hq": "Ingelheim, Germany",
+    "sector": "GCC - Healthcare",
+    "india_hubs": ["Bengaluru", "Mumbai"],
+    "relevance": "Shared services support and regional sales management teams seek expertise in customer engagement and CRM pipelines.",
+    "career_url": "https://careers.boehringer-ingelheim.com/"
+  },
+  {
+    "id": 54,
+    "name": "Merck Group",
+    "hq": "Darmstadt, Germany",
+    "sector": "GCC - Science & Tech",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Merck Business Services center in Bangalore hires for analytics, CRM tools, and business enablement.",
+    "career_url": "https://www.merckgroup.com/en/careers.html"
+  },
+  {
+    "id": 55,
+    "name": "Munich Re",
+    "hq": "Munich, Germany",
+    "sector": "GCC - Insurance",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Data analytics and intelligence hubs supporting reinsurance platforms globally look for analytical managers.",
+    "career_url": "https://www.munichre.com/en/company/careers.html"
+  },
+  {
+    "id": 56,
+    "name": "Commerzbank",
+    "hq": "Frankfurt, Germany",
+    "sector": "GCC - Financial Services",
+    "india_hubs": ["Gurugram"],
+    "relevance": "Commerzbank's captive IT and operations hub (Neumark) hires for operations excellence, agile project management, and governance.",
+    "career_url": "https://www.commerzbank.de/en/hauptnavigation/karriere/karriere.html"
+  },
+  {
+    "id": 57,
+    "name": "Julius Baer",
+    "hq": "Zurich, Switzerland",
+    "sector": "GCC - Wealth Management",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Private banking tech and services center in Bangalore hires for business reporting, project management, and enablement.",
+    "career_url": "https://www.juliusbaer.com/en/careers/"
+  },
+  {
+    "id": 58,
+    "name": "L'Oreal",
+    "hq": "Clichy, France",
+    "sector": "GCC - Consumer Products",
+    "india_hubs": ["Bengaluru", "Mumbai"],
+    "relevance": "Digital and marketing operations support centers in Bangalore run data analytics and CRM campaigns.",
+    "career_url": "https://careers.loreal.com/en_US/content/Home"
+  },
+  {
+    "id": 59,
+    "name": "Nestlé",
+    "hq": "Vevey, Switzerland",
+    "sector": "GCC - Food & Beverage",
+    "india_hubs": ["Bengaluru", "Gurugram"],
+    "relevance": "Nestlé Global Business Services centers coordinate commercial data analytics, partner management, and sales enablement.",
+    "career_url": "https://www.nestle.com/jobs"
+  },
+  {
+    "id": 60,
+    "name": "Danone",
+    "hq": "Paris, France",
+    "sector": "GCC - Food & Beverage",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Regional commercial management and shared services support look for business planning and market intelligence skills.",
+    "career_url": "https://careers.danone.com/en-global.html"
+  },
+  {
+    "id": 61,
+    "name": "Heineken",
+    "hq": "Amsterdam, Netherlands",
+    "sector": "GCC - Consumer Goods",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Heineken Global Shared Services (HGSS) in Bangalore manages finance, sales analytics, and business services.",
+    "career_url": "https://www.theheinekencompany.com/careers"
+  },
+  {
+    "id": 62,
+    "name": "Adidas",
+    "hq": "Herzogenaurach, Germany",
+    "sector": "GCC - Sports & Apparel",
+    "india_hubs": ["Bengaluru", "Gurugram"],
+    "relevance": "Global sales operations support and digital hub in Bangalore hires for sales tracking and CRM systems.",
+    "career_url": "https://careers.adidas-group.com/"
+  },
+  {
+    "id": 63,
+    "name": "Puma",
+    "hq": "Herzogenaurach, Germany",
+    "sector": "GCC - Sports & Apparel",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Puma India HQ in Bangalore coordinates commercial operations, wholesale sales execution, and marketing campaigns.",
+    "career_url": "https://about.puma.com/en/careers"
+  },
+  {
+    "id": 64,
+    "name": "Continental",
+    "hq": "Hanover, Germany",
+    "sector": "GCC - Automotive & Tech",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Continental Technical Center India (TCI) hires for business coordination, pre-sales engineering, and project ops.",
+    "career_url": "https://www.continental.com/en/careers/"
+  },
+  {
+    "id": 65,
+    "name": "Michelin",
+    "hq": "Clermont-Ferrand, France",
+    "sector": "GCC - Manufacturing",
+    "india_hubs": ["Pune"],
+    "relevance": "Michelin India Technology Center hires managers for customer operations, sales support, and digital service strategy.",
+    "career_url": "https://jobs.michelin.com.sg/"
+  },
+  {
+    "id": 66,
+    "name": "Saint-Gobain",
+    "hq": "Courbevoie, France",
+    "sector": "GCC - Industrial",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Saint-Gobain Research India (SGRI) and business support centers hire for market studies and commercial excellence.",
+    "career_url": "https://www.saint-gobain.com/en/careers"
+  },
+  {
+    "id": 67,
+    "name": "Solvay",
+    "hq": "Brussels, Belgium",
+    "sector": "GCC - Chemicals",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Solvay Business Services in Bangalore handles global procurement, analytics, and business reporting.",
+    "career_url": "https://www.solvay.com/en/careers"
+  },
+  {
+    "id": 68,
+    "name": "AkzoNobel",
+    "hq": "Amsterdam, Netherlands",
+    "sector": "GCC - Paints",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Shared service center handles commercial operations support, customer journey analytics, and CRM management.",
+    "career_url": "https://www.akzonobel.com/en/careers"
+  },
+  {
+    "id": 69,
+    "name": "Stellantis",
+    "hq": "Hoofddorp, Netherlands",
+    "sector": "GCC - Automotive",
+    "india_hubs": ["Bengaluru", "Pune", "Chennai"],
+    "relevance": "Stellantis ICT hubs in India support global commercial IT, digital customer experiences, and market analytics.",
+    "career_url": "https://www.stellantis.com/en/careers"
+  },
+  {
+    "id": 70,
+    "name": "Volvo Group",
+    "hq": "Gothenburg, Sweden",
+    "sector": "GCC - Automotive & Transport",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Volvo Group Connected Solutions and IT centers in Bangalore hire managers for business development support and GTM coordination.",
+    "career_url": "https://www.volvogroup.com/en/careers.html"
+  },
+  {
+    "id": 71,
+    "name": "BMW",
+    "hq": "Munich, Germany",
+    "sector": "GCC - Automotive",
+    "india_hubs": ["Chennai", "Pune"],
+    "relevance": "BMW Group Financial Services and sales operations centers seek managers for retail sales programs and CRM coordination.",
+    "career_url": "https://www.bmwgroup.jobs/"
+  },
+  {
+    "id": 72,
+    "name": "Mercedes-Benz",
+    "hq": "Stuttgart, Germany",
+    "sector": "GCC - Automotive",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Mercedes-Benz Research and Development India (MBRDI) Bengaluru hires for business operations, GTM alignment, and software program management.",
+    "career_url": "https://mbrdi.mercedes-benz.co.in/careers/"
+  },
+  {
+    "id": 73,
+    "name": "Volkswagen",
+    "hq": "Wolfsburg, Germany",
+    "sector": "GCC - Automotive",
+    "india_hubs": ["Pune"],
+    "relevance": "Volkswagen Group Technology Solutions India (VGTS) hires for IT business services, demand management, and project coordination.",
+    "career_url": "https://www.volkswagen-group-info.de/en/careers"
+  },
+  {
+    "id": 74,
+    "name": "Bureau Veritas",
+    "hq": "Neuilly-sur-Seine, France",
+    "sector": "Testing & Certification",
+    "india_hubs": ["Noida", "Bengaluru"],
+    "relevance": "Global testing firm. BD, commercial excellence, and proposal management roles are highly aligned.",
+    "career_url": "https://careers.bureauveritas.com/"
+  },
+  {
+    "id": 75,
+    "name": "SGS",
+    "hq": "Geneva, Switzerland",
+    "sector": "Testing & Certification",
+    "india_hubs": ["Bengaluru", "Chennai"],
+    "relevance": "Extensive pre-sales, bid management, and business development operations in Bangalore and Chennai.",
+    "career_url": "https://www.sgs.com/en/careers"
+  },
+  {
+    "id": 76,
+    "name": "Intertek",
+    "hq": "London, United Kingdom",
+    "sector": "Testing & Certification",
+    "india_hubs": ["Bengaluru", "Mumbai"],
+    "relevance": "Testing and assurance provider. Seeks BD managers, campaign planners, and commercial operations experts.",
+    "career_url": "https://www.intertek.com/careers/"
+  },
+  {
+    "id": 77,
+    "name": "Sage Group",
+    "hq": "Newcastle upon Tyne, United Kingdom",
+    "sector": "GCC - Enterprise Software",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Sage's India centers support global operations, analytics, CRM databases, and sales support teams.",
+    "career_url": "https://www.sage.com/en-gb/company/careers/"
+  },
+  {
+    "id": 78,
+    "name": "AVEVA",
+    "hq": "Cambridge, United Kingdom",
+    "sector": "GCC - Industrial Software",
+    "india_hubs": ["Bengaluru", "Hyderabad"],
+    "relevance": "Hires for global sales operations, CRM analytics, bid management, and partner enablement programs.",
+    "career_url": "https://www.aveva.com/en/about/careers/"
+  },
+  {
+    "id": 79,
+    "name": "Arm",
+    "hq": "Cambridge, United Kingdom",
+    "sector": "GCC - Semiconductor IP",
+    "india_hubs": ["Bengaluru", "Noida"],
+    "relevance": "Arm Bangalore handles complex operations, marketing analytics, and partner coordination globally.",
+    "career_url": "https://careers.arm.com/"
+  },
+  {
+    "id": 80,
+    "name": "Pearson",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Education Tech",
+    "india_hubs": ["Bengaluru", "Noida"],
+    "relevance": "Pearson GBS handles global customer operations, marketing campaigns, and B2B analytics.",
+    "career_url": "https://www.pearson.com/en-gb/careers.html"
+  },
+  {
+    "id": 81,
+    "name": "RELX Group",
+    "hq": "London, United Kingdom",
+    "sector": "GCC - Data & Analytics",
+    "india_hubs": ["Chennai", "Bengaluru"],
+    "relevance": "Parent of LexisNexis and Elsevier. Hires extensively for research analysts, Salesforce developers, and database managers.",
+    "career_url": "https://www.relx.com/careers"
+  },
+  {
+    "id": 82,
+    "name": "Experian",
+    "hq": "Dublin, Ireland",
+    "sector": "GCC - Credit & Data Services",
+    "india_hubs": ["Hyderabad", "Bengaluru"],
+    "relevance": "Experian GBS centers hire for marketing operations, pipeline analytics, and strategic client enablement.",
+    "career_url": "https://www.experian.in/careers"
+  },
+  {
+    "id": 83,
+    "name": "Kantar",
+    "hq": "London, United Kingdom",
+    "sector": "Market Research & Consulting",
+    "india_hubs": ["Bengaluru", "Hyderabad"],
+    "relevance": "Leading research agency. Direct fit for Market Intelligence, GTM Strategy, and B2B Research Management.",
+    "career_url": "https://www.kantar.com/careers"
+  },
+  {
+    "id": 84,
+    "name": "Ipsos",
+    "hq": "Paris, France",
+    "sector": "Market Research & Consulting",
+    "india_hubs": ["Bengaluru", "Mumbai"],
+    "relevance": "Global research and advisory firm. Excellent alignment for Market Intelligence and Account-Based Marketing roles.",
+    "career_url": "https://www.ipsos.com/en/careers"
+  },
+  {
+    "id": 85,
+    "name": "GfK",
+    "hq": "Nuremberg, Germany",
+    "sector": "Market Research & Tech",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Provides market insights and retail analytics. Hiring for sales operations, GTM, and research managers.",
+    "career_url": "https://www.gfk.com/careers"
+  },
+  {
+    "id": 86,
+    "name": "Cloud Odyssey",
+    "hq": "London, United Kingdom",
+    "sector": "IT Consulting",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "UK Salesforce consulting boutique. Fits candidate's experience in Salesforce implementation, HubSpot, and RevOps.",
+    "career_url": "https://www.cloudodyssey.co/careers/"
+  },
+  {
+    "id": 87,
+    "name": "FDM Group",
+    "hq": "London, United Kingdom",
+    "sector": "IT Consulting",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Hires for tech academy training, client account management, and corporate business development.",
+    "career_url": "https://www.fdmgroup.com/careers/"
+  },
+  {
+    "id": 88,
+    "name": "Kainos",
+    "hq": "Belfast, United Kingdom",
+    "sector": "IT Consulting",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Workday and digital services consulting partner. Roles in sales enablement, bid strategy, and GTM.",
+    "career_url": "https://www.kainos.com/careers"
+  },
+  {
+    "id": 89,
+    "name": "Devoteam",
+    "hq": "Levallois-Perret, France",
+    "sector": "IT Consulting",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Cloud and digital transform consulting. High growth in India; matches GTM and sales enablement competencies.",
+    "career_url": "https://www.devoteam.com/careers/"
+  },
+  {
+    "id": 90,
+    "name": "GFT Technologies",
+    "hq": "Stuttgart, Germany",
+    "sector": "IT Consulting & Fintech",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "IT partner for financial services. Seeking pre-sales support, bid management, and client operations managers.",
+    "career_url": "https://www.gft.com/int/en/careers"
+  },
+  {
+    "id": 91,
+    "name": "Reply",
+    "hq": "Turin, Italy",
+    "sector": "IT Consulting & Digital",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Network of highly specialized IT companies. Opportunities in partner management and pipeline orchestration.",
+    "career_url": "https://www.reply.com/en/careers/"
+  },
+  {
+    "id": 92,
+    "name": "Akkodis",
+    "hq": "Zurich, Switzerland",
+    "sector": "Engineering & R&D Services",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Smart industry technology solutions. Pre-sales coordination, bid desk, and business development support opportunities.",
+    "career_url": "https://www.akkodis.com/en/careers"
+  },
+  {
+    "id": 93,
+    "name": "Altran / Capgemini Engineering",
+    "hq": "Paris, France",
+    "sector": "Engineering Services",
+    "india_hubs": ["Bengaluru", "Hyderabad"],
+    "relevance": "Engineering and R&D division. Focuses on large enterprise accounts, IoT, and high-value proposal cycles.",
+    "career_url": "https://www.capgemini.com/careers/"
+  },
+  {
+    "id": 94,
+    "name": "Expleo",
+    "hq": "Montigny-le-Bretonneux, France",
+    "sector": "IT & Engineering Consulting",
+    "india_hubs": ["Pune", "Bengaluru"],
+    "relevance": "Technology partner for aerospace, automotive, and defense. Fits bid management, pre-sales and GTM workflows.",
+    "career_url": "https://expleo.com/global/en/careers/"
+  },
+  {
+    "id": 95,
+    "name": "Alten",
+    "hq": "Boulogne-Billancourt, France",
+    "sector": "Engineering & Tech Consulting",
+    "india_hubs": ["Bengaluru", "Pune"],
+    "relevance": "Engineering consultancy. Hires managers for business operations, client success, and sales pipelines.",
+    "career_url": "https://www.alten.com/careers/"
+  },
+  {
+    "id": 96,
+    "name": "SQS / Expleo Group",
+    "hq": "Cologne, Germany",
+    "sector": "Quality Assurance & IT Services",
+    "india_hubs": ["Pune", "Bengaluru"],
+    "relevance": "Quality assurance and testing consultancy. Seeks proposal managers, pre-sales coordinators, and account development managers.",
+    "career_url": "https://expleo.com/global/en/careers/"
+  },
+  {
+    "id": 97,
+    "name": "Amadeus",
+    "hq": "Madrid, Spain",
+    "sector": "GCC - Travel Technology",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Amadeus Labs Bangalore is a major hub. Roles in GTM coordination, B2B marketing, and sales operations.",
+    "career_url": "https://amadeus.com/en/careers"
+  },
+  {
+    "id": 98,
+    "name": "Software AG",
+    "hq": "Darmstadt, Germany",
+    "sector": "Enterprise Software",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Digital integration and business process transformation. Strong fit for pre-sales, sales enablement, and CRM management.",
+    "career_url": "https://www.softwareag.com/en_co/company/careers.html"
+  },
+  {
+    "id": 99,
+    "name": "TomTom",
+    "hq": "Amsterdam, Netherlands",
+    "sector": "GCC - Location Tech",
+    "india_hubs": ["Pune", "Bengaluru"],
+    "relevance": "Mapping and geolocation giant. Hires for partner support, digital marketing campaigns, and business analytics.",
+    "career_url": "https://www.tomtom.com/careers/"
+  },
+  {
+    "id": 100,
+    "name": "Adecco Group",
+    "hq": "Zurich, Switzerland",
+    "sector": "HR Services & Outsourcing",
+    "india_hubs": ["Bengaluru"],
+    "relevance": "Global workforce solutions firm. Seeking Senior Managers for Business Development and GTM strategy in BPO/ITES segments.",
+    "career_url": "https://www.adeccogroup.com/careers/"
+  }
+]
